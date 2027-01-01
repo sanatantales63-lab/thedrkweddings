@@ -113,7 +113,7 @@ export const Footer: React.FC = () => {
                   className="flex items-center gap-2 text-stone-400 hover:text-white text-xs uppercase tracking-[0.2em] font-black transition-colors"
                 >
                   <YoutubeIcon className="w-3.5 h-3.5" />
-                  <span>YouTube Studio</span>
+                  <span>YouTube</span>
                   <ArrowUpRight size={12} className="opacity-60" />
                 </a>
 

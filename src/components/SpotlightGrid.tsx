@@ -10,41 +10,41 @@ export const SpotlightGrid: React.FC<SpotlightGridProps> = ({ onOpenLightbox }) 
   const spotlightItems: GalleryItem[] = [
     {
       id: 'spot-1',
-      url: '/assets/photos/stories/mudit-muskan/01_01.jpg',
-      title: 'Mudit & Muskan — Royal Rajputana Vows',
-      location: 'Palace of Heritage, Rajasthan',
+      url: '/assets/photos/curated/spotlight-mandap-petals.jpg',
+      title: 'Beneath The Floral Canopy',
+      location: 'Hilltop Heritage Mandap',
       category: 'royal',
       aspect: 'portrait',
     },
     {
       id: 'spot-2',
-      url: '/assets/photos/gallery/luxury-wedding-moments-jaisalmer-desert.jpg',
-      title: 'Sunsets in Thar — Pre-Wedding Odyssey',
-      location: 'Golden Dunes, Jaisalmer',
+      url: '/assets/photos/curated/spotlight-udaipur-terrace.jpg',
+      title: 'Twilight Reflections on Lake Pichola',
+      location: 'Udaipur, Rajasthan',
       category: 'pre-wedding',
       aspect: 'landscape',
     },
     {
       id: 'spot-3',
-      url: '/assets/photos/gallery/indian-bride-candid-shots-jodhpur.jpeg',
-      title: 'The Solitary Silence Before The Mandap',
-      location: 'Jodhpur Heritage Suite',
+      url: '/assets/photos/curated/spotlight-bridal-veil.jpg',
+      title: 'The Flowing Crimson Veil',
+      location: 'Heritage Fort Ramparts',
       category: 'portraits',
       aspect: 'portrait',
     },
     {
       id: 'spot-4',
-      url: '/assets/photos/gallery/best-wedding-photographer-rajasthan-umaid-bhawan.jpg',
-      title: 'Architectural Splendor & Grandeur',
-      location: 'Umaid Bhawan, Jodhpur',
+      url: '/assets/photos/curated/spotlight-mountain-vows.jpg',
+      title: 'Sacred Vows by The Alpine Lake',
+      location: 'Mountain Destination',
       category: 'royal',
       aspect: 'landscape',
     },
     {
       id: 'spot-5',
-      url: '/assets/photos/gallery/rfm-wedding-photography-jodhpur-royal-baraat.jpg',
-      title: 'The Unstoppable Joy of the Royal Baraat',
-      location: 'Jaipur Estate',
+      url: '/assets/photos/curated/spotlight-floral-aisle.jpg',
+      title: 'Walking Down The Palm-Lined Aisle',
+      location: 'Tropical Estate Celebration',
       category: 'candids',
       aspect: 'landscape',
     },
@@ -165,7 +165,7 @@ export const SpotlightGrid: React.FC<SpotlightGridProps> = ({ onOpenLightbox }) 
               <img
                 src={spotlightItems[3].url}
                 alt={spotlightItems[3].title}
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                className="w-full h-full object-cover object-[50%_62%] transition-transform duration-700 group-hover:scale-105"
               />
             </div>
             <div className="mt-4 flex justify-between items-baseline">
@@ -190,7 +190,7 @@ export const SpotlightGrid: React.FC<SpotlightGridProps> = ({ onOpenLightbox }) 
               <img
                 src={spotlightItems[4].url}
                 alt={spotlightItems[4].title}
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                className="w-full h-full object-cover object-[50%_58%] transition-transform duration-700 group-hover:scale-105"
               />
             </div>
             <div className="mt-4 flex justify-between items-baseline">

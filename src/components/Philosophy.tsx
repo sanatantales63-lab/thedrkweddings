@@ -12,7 +12,7 @@ export const Philosophy: React.FC = () => {
             <div className="relative p-3 sm:p-4 bg-white border border-[#E2DAD0] shadow-[0_12px_40px_rgba(0,0,0,0.04)] max-w-lg w-full">
               <div className="relative aspect-[3/4] overflow-hidden bg-[#ECE6DC]">
                 <img
-                  src="/assets/photos/gallery/editorial-wedding-photography-rajasthan.jpg"
+                  src="/assets/photos/curated/slider-motion-bride.jpg"
                   alt="The DRK Signature Fine Art Editorial"
                   loading="lazy"
                   className="w-full h-full object-cover transition-transform duration-700 ease-out hover:scale-102"

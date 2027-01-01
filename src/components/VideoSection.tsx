@@ -155,7 +155,7 @@ export const VideoSection: React.FC<VideoSectionProps> = ({ onPlayFilm }) => {
     location: 'Royal Heritage Palace, Rajasthan',
     duration: '04:42',
     youtubeId: 'lzHl-Z0vxHU',
-    thumbnail: '/assets/photos/hero/CROUSEAL-1_04.jpg',
+    thumbnail: '/assets/photos/curated/spotlight-mandap-petals.jpg',
     description: 'A grand royal union woven with twilight pheras, tearful smiles, and celebration under desert stars.',
   };
 

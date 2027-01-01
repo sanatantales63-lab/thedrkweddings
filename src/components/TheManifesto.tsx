@@ -7,7 +7,7 @@ export const TheManifesto: React.FC = () => {
       id="manifesto"
       className="relative py-40 md:py-60 px-6 bg-center bg-cover overflow-hidden flex items-center justify-center select-none"
       style={{
-        backgroundImage: `linear-gradient(rgba(12, 10, 9, 0.65), rgba(12, 10, 9, 0.75)), url('/assets/photos/stories/mudit-muskan/01_03.jpg')`,
+        backgroundImage: `linear-gradient(rgba(12, 10, 9, 0.65), rgba(12, 10, 9, 0.78)), url('/assets/photos/curated/manifesto-bg.jpg')`,
       }}
     >
       <div className="max-w-5xl mx-auto text-center relative z-10 px-4">

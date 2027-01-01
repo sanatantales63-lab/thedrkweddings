@@ -10,7 +10,7 @@ export const CuratedPortfolio: React.FC<CuratedPortfolioProps> = ({ onOpenLightb
   const flagshipStories: (GalleryItem & { subtitle: string; tag: string })[] = [
     {
       id: 'p-1',
-      url: '/assets/photos/stories/mudit-muskan/01_01.jpg',
+      url: '/assets/photos/hero/web/hero-1-1400.jpg',
       title: 'Mudit & Muskan',
       subtitle: 'A Royal Rajput Symphony of Twilight Pheras & Desert Stars',
       location: 'Heritage Haveli, Rajasthan',
@@ -20,7 +20,7 @@ export const CuratedPortfolio: React.FC<CuratedPortfolioProps> = ({ onOpenLightb
     },
     {
       id: 'p-2',
-      url: '/assets/photos/stories/rahul-priyanka/destination-wedding-photographer-jodhpur.jpg',
+      url: '/assets/photos/curated/slider-golden-chhatri.jpg',
       title: 'Rahul & Priyanka',
       subtitle: 'A Dance of Stars, Neon Sangeet & Sacred Vedic Rituals',
       location: 'Jaipur Grand Estate',
@@ -30,7 +30,7 @@ export const CuratedPortfolio: React.FC<CuratedPortfolioProps> = ({ onOpenLightb
     },
     {
       id: 'p-3',
-      url: '/assets/photos/stories/siddharth-shamya/01_01.jpg',
+      url: '/assets/photos/curated/spotlight-udaipur-terrace.jpg',
       title: 'Siddharth & Shamya',
       subtitle: 'Mirrored Lake Waters, Intimate Courtyard Vows & Jasmine Air',
       location: 'Lake Pichola, Udaipur',
@@ -40,7 +40,7 @@ export const CuratedPortfolio: React.FC<CuratedPortfolioProps> = ({ onOpenLightb
     },
     {
       id: 'p-4',
-      url: '/assets/photos/gallery/indian-bride-candid-shots-jodhpur.jpeg',
+      url: '/assets/photos/curated/about-bridal-grace.jpg',
       title: 'The Solitary Reflection',
       subtitle: 'Quiet, unrepeatable seconds before the sacred aisle',
       location: 'Jodhpur Heritage Suite',
@@ -54,7 +54,7 @@ export const CuratedPortfolio: React.FC<CuratedPortfolioProps> = ({ onOpenLightb
   const ritualMoments: (GalleryItem & { tag: string })[] = [
     {
       id: 'r-1',
-      url: '/assets/photos/hero/CROUSEAL-1_07.jpg',
+      url: '/assets/photos/curated/spotlight-mandap-petals.jpg',
       title: 'The Haldi Euphoria',
       location: 'Courtyard Revelry & Marigold Petals',
       tag: 'CANDID RITUAL',
@@ -63,7 +63,7 @@ export const CuratedPortfolio: React.FC<CuratedPortfolioProps> = ({ onOpenLightb
     },
     {
       id: 'r-2',
-      url: '/assets/photos/gallery/rfm-wedding-photography-jodhpur-royal-baraat.jpg',
+      url: '/assets/photos/curated/slider-baraat-euphoria.jpg',
       title: 'The Royal Baraat',
       location: 'Jodhpur Fort Procession & Dhol Beats',
       tag: 'FESTIVE ENERGY',
@@ -72,7 +72,7 @@ export const CuratedPortfolio: React.FC<CuratedPortfolioProps> = ({ onOpenLightb
     },
     {
       id: 'r-3',
-      url: '/assets/photos/hero/CROUSEAL-1_11.jpg',
+      url: '/assets/photos/hero/web/hero-3-1400.jpg',
       title: 'Under A Million Fairy Lights',
       location: 'Open Amphitheatre Midnight Vows',
       tag: 'EVENING GRANDEUR',

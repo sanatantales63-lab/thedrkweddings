@@ -56,15 +56,15 @@ export const HorizontalSlider: React.FC = () => {
   }, []);
 
   const images = [
-    { src: '/assets/photos/hero/CROUSEAL-1_01.jpg',                                        label: 'Bridal Veil',             location: 'Hazaribagh' },
-    { src: '/assets/photos/gallery/best-wedding-photographer-rajasthan-umaid-bhawan.jpg',   label: 'Grand Palace Vows',       location: 'Rajasthan' },
-    { src: '/assets/photos/gallery/indian-bride-candid-shots-jodhpur.jpeg',                 label: 'The Solitary Moment',     location: 'Jodhpur' },
-    { src: '/assets/photos/gallery/luxury-wedding-moments-jaisalmer-desert.jpg',            label: 'Sunset Silhouettes',      location: 'Thar Desert' },
-    { src: '/assets/photos/gallery/rfm-wedding-photography-jodhpur-royal-baraat.jpg',       label: 'The Royal Revelry',       location: 'Heritage Haveli' },
-    { src: '/assets/photos/gallery/cinematic-wedding-filmmaker-jaipur-palace.jpg',          label: 'Illuminated Procession',  location: 'Jaipur' },
-    { src: '/assets/photos/gallery/editorial-wedding-photography-rajasthan.jpg',            label: 'Heirloom Polki',          location: 'Heritage Estate' },
-    { src: '/assets/photos/gallery/traditional-indian-wedding-photography-udaipur.jpg',     label: 'Lakeside Vows',           location: 'Udaipur' },
-    { src: '/assets/photos/hero/CROUSEAL-1_03.jpg',                                        label: 'Sacred Rituals',          location: 'Jharkhand' },
+    { src: '/assets/photos/curated/slider-motion-bride.jpg',      label: 'Stillness in Motion',     location: 'Editorial Suite' },
+    { src: '/assets/photos/curated/slider-palace-waltz.jpg',      label: 'Palace Waltz',            location: 'Rajasthan' },
+    { src: '/assets/photos/curated/slider-fort-lehenga.jpg',      label: 'Crimson Couture',         location: 'Heritage Fort' },
+    { src: '/assets/photos/curated/slider-marble-pavilion.jpg',   label: 'Marble Whispers',         location: 'Udaipur' },
+    { src: '/assets/photos/curated/slider-baraat-euphoria.jpg',   label: 'The Baraat Euphoria',     location: 'Royal Celebration' },
+    { src: '/assets/photos/curated/slider-golden-chhatri.jpg',    label: 'Golden Chhatris',         location: 'Jaisalmer' },
+    { src: '/assets/photos/curated/slider-balcony-glance.jpg',    label: 'Stolen Glance',           location: 'Heritage Haveli' },
+    { src: '/assets/photos/curated/slider-sacred-river-vows.jpg', label: 'Sacred River Vows',       location: 'Rishikesh' },
+    { src: '/assets/photos/curated/slider-autumn-chemistry.jpg',  label: 'Unscripted Chemistry',    location: 'Pre-Wedding' },
   ];
 
   return (

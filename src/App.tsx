@@ -58,11 +58,11 @@ export function App() {
     };
   }, []);
 
-  // Freeze smooth-scroll while the loader curtain is down
+  // Freeze smooth-scroll while the loader curtain or navigation menu is open
   useEffect(() => {
-    if (loading) lenisRef.current?.stop();
+    if (loading || isSidebarOpen) lenisRef.current?.stop();
     else lenisRef.current?.start();
-  }, [loading]);
+  }, [loading, isSidebarOpen]);
 
   // Always land on the hero after a refresh
   useEffect(() => {
@@ -99,8 +99,9 @@ export function App() {
 
       {/* Navbar */}
       <Navbar
-        onMenuClick={() => setIsSidebarOpen(true)}
+        onMenuClick={() => setIsSidebarOpen((prev) => !prev)}
         onOpenContact={handleOpenContact}
+        isMenuOpen={isSidebarOpen}
       />
 
       {/* Slide-out Drawer */}

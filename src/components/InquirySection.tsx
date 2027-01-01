@@ -80,7 +80,7 @@ export const InquirySection: React.FC = () => {
         <div className="w-full lg:w-7/12 reveal delay-200">
           <div className="w-full rounded-[2rem] overflow-hidden shadow-xl bg-[#1A1A1A]">
             <img
-              src="/assets/photos/gallery/cinematic-wedding-filmmaker-jaipur-palace.jpg"
+              src="/assets/photos/curated/manifesto-bg.jpg"
               alt="The DRK Weddings - Traditional Royal Indian Bridal Moment"
               className="w-full h-[350px] md:h-[450px] object-cover object-center transition-transform duration-700 hover:scale-105"
               loading="lazy"

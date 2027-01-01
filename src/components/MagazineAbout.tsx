@@ -101,14 +101,14 @@ export const MagazineAbout: React.FC = () => {
             >
               <div className="aspect-[3/4] overflow-hidden bg-stone-200 shadow-md">
                 <img
-                  src="/assets/photos/stories/mudit-muskan/01_01.jpg"
-                  alt="Royal Couple Portrait"
-                  className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                  src="/assets/photos/curated/about-bridal-grace.jpg"
+                  alt="Editorial Bridal Grace"
+                  className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700"
                 />
               </div>
               <div className="flex justify-between items-baseline text-[10px] font-black uppercase tracking-[0.25em] text-stone-400">
-                <span>The Sacred Vows</span>
-                <span>Rajasthan</span>
+                <span>Bridal Grace</span>
+                <span>Editorial</span>
               </div>
             </motion.div>
 
@@ -121,14 +121,14 @@ export const MagazineAbout: React.FC = () => {
             >
               <div className="aspect-[3/4] overflow-hidden bg-stone-200 shadow-md">
                 <img
-                  src="/assets/photos/gallery/indian-bride-candid-shots-jodhpur.jpeg"
-                  alt="Editorial Bridal Grace"
+                  src="/assets/photos/curated/about-arch-poetry.jpg"
+                  alt="Architectural Poetry Couple Portrait"
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                 />
               </div>
               <div className="flex justify-between items-baseline text-[10px] font-black uppercase tracking-[0.25em] text-stone-400">
-                <span>Heirloom Polki</span>
-                <span>Jodhpur</span>
+                <span>Architectural Poetry</span>
+                <span>Rajasthan</span>
               </div>
             </motion.div>
           </div>

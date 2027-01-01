@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { MessageCircle, Send, CheckCircle2 } from 'lucide-react';
+import { MessageCircle, Send, CheckCircle2, ArrowUpRight } from 'lucide-react';
+import { InstagramIcon, YoutubeIcon } from './Icons';
 import { STUDIO_DETAILS } from '../data/weddingData';
 
 export const ContactSection: React.FC = () => {
@@ -45,7 +46,7 @@ export const ContactSection: React.FC = () => {
       <div
         className="min-h-[80vh] md:min-h-[70vh] px-6 md:px-20 relative overflow-hidden flex flex-col justify-center items-center py-20 md:py-28"
         style={{
-          backgroundImage: "url('/assets/photos/stories/mudit-muskan/01_01.jpg')",
+          backgroundImage: "url('/assets/photos/curated/contact-bg.jpg')",
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundRepeat: 'no-repeat',
@@ -103,6 +104,31 @@ export const ContactSection: React.FC = () => {
             >
               {showForm ? 'Hide Inquiry Form' : 'Fill Consultation Form'}
             </button>
+          </div>
+
+          {/* Direct Social Links */}
+          <div className="mt-10 flex flex-wrap items-center justify-center gap-6 text-stone-300">
+            <a
+              href={STUDIO_DETAILS.instagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex items-center gap-2 text-[10px] font-black uppercase tracking-[0.3em] hover:text-[#E6CFA0] transition-colors"
+            >
+              <InstagramIcon className="w-3.5 h-3.5" />
+              <span>Instagram</span>
+              <ArrowUpRight size={12} className="opacity-60 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+            </a>
+            <span className="w-1 h-1 rounded-full bg-white/30" />
+            <a
+              href={STUDIO_DETAILS.youtubeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex items-center gap-2 text-[10px] font-black uppercase tracking-[0.3em] hover:text-[#E6CFA0] transition-colors"
+            >
+              <YoutubeIcon className="w-3.5 h-3.5" />
+              <span>YouTube</span>
+              <ArrowUpRight size={12} className="opacity-60 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+            </a>
           </div>
         </div>
       </div>

@@ -246,7 +246,7 @@ export const Hero: React.FC<HeroProps> = ({ onPlayFilm, ready = true }) => {
           initial={{ opacity: 0, scale: 0.6, rotate: -40 }}
           animate={{ opacity: 1, scale: 1, rotate: 0 }}
           transition={{ duration: 1.1, delay: 1.1, ease: EASE_OUT }}
-          className="absolute z-30 top-[7.6rem] right-5 md:top-auto md:bottom-[calc(8vh_+_3.5rem)] md:right-[calc(9vw_+_var(--fw)_-_56px)]"
+          className="absolute z-30 top-[7.6rem] right-5 md:top-auto md:bottom-[calc(8vh_+_2rem)] md:right-[calc(9vw_-_3rem)]"
         >
           <ReelBadge onClick={onPlayFilm} className="relative w-[76px] h-[76px] md:w-28 md:h-28" />
         </motion.div>
@@ -258,7 +258,7 @@ export const Hero: React.FC<HeroProps> = ({ onPlayFilm, ready = true }) => {
       {/* ── Copy ── */}
       <motion.div
         style={{ y: contentY, opacity: contentOpacity }}
-        className="absolute inset-0 z-20 pointer-events-none flex flex-col justify-between px-5 pt-[8rem] pb-8 md:pl-[6vw] md:pr-[6vw] md:pt-[17vh] md:pb-[8vh]"
+        className="absolute inset-0 z-20 pointer-events-none flex flex-col justify-between px-5 pt-[8rem] pb-24 md:pl-[6vw] md:pr-[6vw] md:pt-[17vh] md:pb-[8vh]"
       >
         {ready && (
           <>

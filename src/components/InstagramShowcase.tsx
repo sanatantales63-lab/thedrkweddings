@@ -5,27 +5,27 @@ import { STUDIO_DETAILS, INSTAGRAM_HIGHLIGHTS } from '../data/weddingData';
 export const InstagramShowcase: React.FC = () => {
   const instaGrid = [
     {
-      img: '/assets/photos/hero/CROUSEAL-1_01.jpg',
+      img: '/assets/photos/hero/web/hero-1-1400.jpg',
       caption: 'When silence speaks louder than words. Royal Rajput wedding in Rajasthan.',
     },
     {
-      img: '/assets/photos/stories/mudit-muskan/01_02.jpg',
+      img: '/assets/photos/curated/lookbook-mandap-joy.jpg',
       caption: 'Mudit & Muskan — A celebration of pure unconditional devotion.',
     },
     {
-      img: '/assets/photos/gallery/indian-bride-candid-shots-jodhpur.jpeg',
+      img: '/assets/photos/curated/about-bridal-grace.jpg',
       caption: 'The solitary breath before the sacred vows. Fine art bridal portraiture.',
     },
     {
-      img: '/assets/photos/hero/CROUSEAL-1_07.jpg',
-      caption: 'Haldi celebrations drenched in yellow marigold petals and boundless joy!',
+      img: '/assets/photos/curated/spotlight-mandap-petals.jpg',
+      caption: 'Beneath a floral canopy drenched in rose petals and boundless joy!',
     },
     {
-      img: '/assets/photos/gallery/rfm-wedding-photography-jodhpur-royal-baraat.jpg',
-      caption: 'The royal baraat procession arriving under torchlight.',
+      img: '/assets/photos/curated/slider-baraat-euphoria.jpg',
+      caption: 'The royal baraat procession arriving in celebration.',
     },
     {
-      img: '/assets/photos/hero/CROUSEAL-1_10.jpg',
+      img: '/assets/photos/curated/slider-sacred-river-vows.jpg',
       caption: 'Vedic fire reflections. Eternal moments bottled for generations.',
     },
   ];

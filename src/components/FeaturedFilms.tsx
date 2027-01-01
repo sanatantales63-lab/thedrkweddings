@@ -36,7 +36,7 @@ export const FeaturedFilms: React.FC<FeaturedFilmsProps> = ({ onSelectFilm }) =>
         {/* 
           1. MASTER CINEMA THEATER:
           Widescreen 21:9 Letterbox Presentation
-          Features real YouTube cinema video (lzHl-Z0vxHU) from @thedrkstudio
+          Features real YouTube cinema video (lzHl-Z0vxHU) from @thedrkweddings
         */}
         {mainFilm && (
           <div className="mb-20 sm:mb-28">
@@ -153,7 +153,7 @@ export const FeaturedFilms: React.FC<FeaturedFilmsProps> = ({ onSelectFilm }) =>
             className="inline-flex items-center gap-2.5 px-6 py-3 border border-[#C89B3C] text-[#C89B3C] hover:bg-[#C89B3C] hover:text-[#1A1A1A] text-[11px] font-sans font-medium tracking-[0.18em] uppercase transition-all duration-300"
           >
             <YoutubeIcon className="w-4 h-4" />
-            <span>Explore 50+ Films on YouTube (@thedrkstudio) &rarr;</span>
+            <span>Explore 50+ Films on YouTube (@thedrkweddings) &rarr;</span>
           </a>
         </div>
 
