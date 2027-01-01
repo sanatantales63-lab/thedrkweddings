@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUpRight, Phone, Mail, MapPin } from 'lucide-react';
+import { ArrowUpRight, Phone, Mail, MapPin, Clock } from 'lucide-react';
 import { InstagramIcon, YoutubeIcon } from './Icons';
 import { STUDIO_DETAILS } from '../data/weddingData';
 
@@ -135,13 +135,23 @@ export const Footer: React.FC = () => {
                 <span>{STUDIO_DETAILS.location}</span>
               </p>
               <p className="flex items-center gap-2">
+                <Clock size={14} className="text-stone-500 shrink-0" />
+                <span>{STUDIO_DETAILS.hours}</span>
+              </p>
+              <a
+                href={`tel:${STUDIO_DETAILS.phone.replace(/\s+/g, '')}`}
+                className="flex items-center gap-2 hover:text-white transition-colors"
+              >
                 <Phone size={14} className="text-stone-500 shrink-0" />
                 <span>{STUDIO_DETAILS.phone}</span>
-              </p>
-              <p className="flex items-center gap-2">
+              </a>
+              <a
+                href={`mailto:${STUDIO_DETAILS.email}`}
+                className="flex items-center gap-2 hover:text-white transition-colors"
+              >
                 <Mail size={14} className="text-stone-500 shrink-0" />
                 <span>{STUDIO_DETAILS.email}</span>
-              </p>
+              </a>
             </div>
           </div>
         </div>

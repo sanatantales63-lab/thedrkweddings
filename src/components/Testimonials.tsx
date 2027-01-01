@@ -112,14 +112,14 @@ export const Testimonials: React.FC = () => {
 
           {/* Rating pill */}
           <div className="flex items-center gap-4 self-start md:self-auto">
-            <div className="font-serif text-5xl md:text-6xl leading-none text-stone-900">5.0</div>
+            <div className="font-serif text-5xl md:text-6xl leading-none text-stone-900">4.8</div>
             <div className="h-10 w-px bg-stone-300" />
             <div className="flex flex-col gap-2 text-stone-600">
               <div className="text-amber-500">
                 <Stars size={14} />
               </div>
               <span className="text-[10px] font-black uppercase tracking-[0.25em]">
-                Across 100+ Reviews
+                Across 135+ Google Reviews
               </span>
             </div>
           </div>

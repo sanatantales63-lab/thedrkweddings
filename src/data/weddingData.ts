@@ -309,7 +309,7 @@ export const INSTAGRAM_HIGHLIGHTS = [
   { title: 'Happy Clients', count: '120+ Reviews', tag: 'Client Love' },
   { title: "Venues", count: 'Palaces & Haveli', tag: 'Locations' },
   { title: 'BTS 🎬', count: 'Cinema Gear', tag: 'Filmmaking' },
-  { title: 'Client Reviews', count: '5.0 ★ Rated', tag: 'Testimonials' },
+  { title: 'Client Reviews', count: '4.8 ★ (135+)', tag: 'Testimonials' },
 ];
 
 export const PACKAGES_DATA = [
@@ -455,9 +455,10 @@ export const STUDIO_DETAILS = {
   instagramUrl: 'https://www.instagram.com/thedrkweddings?knvt=aGwydm5nbnBha3Jk',
   youtubeHandle: '@thedrkweddings',
   youtubeUrl: 'https://youtube.com/@thedrkweddings?si=aMhrMEQyLko3Vpdt',
-  location: 'Dipugarha, Hazaribagh, Jharkhand & Traveling Worldwide',
-  phone: '+91 99345 04101',
-  whatsapp: '919934504101',
+  location: '1st Floor, Canary Hill Rd, near Biggie Burger, Dipugarha, Hazaribagh, Jharkhand 825301',
+  hours: 'Open 24 Hours',
+  phone: '+91 62019 96896',
+  whatsapp: '916201996896',
   email: 'thedrkweddings@gmail.com',
   specializations: [
     'Fine Art Wedding Cinema',

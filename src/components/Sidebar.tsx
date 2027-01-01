@@ -73,7 +73,7 @@ const MENU_LINKS: MenuItem[] = [
     href: '#testimonials',
     sub: 'Kind Words',
     preview: '/assets/photos/curated/spotlight-udaipur-terrace.jpg',
-    caption: '5.0 Rated Across 100+ Couples',
+    caption: '4.8 ★ Rated · 135+ Google Reviews',
   },
   {
     num: '08',
@@ -148,7 +148,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, setIsOpen }) => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-            className="hidden md:flex fixed inset-0 bg-[#0a0807] text-white overflow-hidden flex-col justify-between p-10 lg:p-14"
+            className="hidden md:flex fixed inset-0 h-dvh bg-[#0a0807] text-white overflow-hidden flex-col justify-between px-10 py-6 lg:px-14 lg:py-8"
           >
             {/* Subtle film grain + ambient glow */}
             <div aria-hidden className="grain absolute inset-0 pointer-events-none" />
@@ -158,7 +158,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, setIsOpen }) => {
             />
 
             {/* Top bar */}
-            <div className="relative z-10 flex items-center justify-between pb-6 border-b border-white/10">
+            <div className="relative z-10 shrink-0 flex items-center justify-between pb-4 border-b border-white/10">
               <div className="flex items-center gap-4">
                 <img
                   src="/assets/logos/drk-logo-clean-white.png"
@@ -183,9 +183,9 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, setIsOpen }) => {
             </div>
 
             {/* Center Split: Left Navigation Chapters + Right Live Photo Preview */}
-            <div className="relative z-10 flex-1 grid grid-cols-12 gap-10 lg:gap-16 items-center py-6 min-h-0">
+            <div className="relative z-10 flex-1 min-h-0 overflow-hidden grid grid-cols-12 gap-10 lg:gap-16 items-center py-4">
               {/* Left: Editorial Chapters */}
-              <nav className="col-span-7 flex flex-col justify-center space-y-1">
+              <nav className="col-span-7 max-h-full overflow-y-auto pr-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden flex flex-col justify-center">
                 {MENU_LINKS.map((item, idx) => {
                   const isActive = hoveredIdx === idx;
                   return (
@@ -200,7 +200,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, setIsOpen }) => {
                         onMouseEnter={() => setHoveredIdx(idx)}
                         onFocus={() => setHoveredIdx(idx)}
                         onClick={() => handleLinkClick(item.href)}
-                        className="group w-full flex items-center justify-between py-2 border-b border-white/[0.06] text-left transition-colors"
+                        className="group w-full flex items-center justify-between py-1.5 border-b border-white/[0.06] text-left transition-colors"
                       >
                         <div className="flex items-baseline gap-5">
                           <span
@@ -211,7 +211,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, setIsOpen }) => {
                             {item.num}
                           </span>
                           <span
-                            className={`font-serif text-3xl lg:text-[2.6rem] leading-tight italic transition-all duration-300 ${
+                            className={`font-serif text-[clamp(1.35rem,3.1vh,2.35rem)] leading-[1.15] italic transition-all duration-300 ${
                               isActive
                                 ? 'text-[#E6CFA0] translate-x-3'
                                 : 'text-white/80 group-hover:text-white'
@@ -244,8 +244,8 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, setIsOpen }) => {
               </nav>
 
               {/* Right: Live Framed Editorial Preview Plate */}
-              <div className="col-span-5 flex flex-col items-center justify-center h-full">
-                <div className="relative w-full max-w-[360px] aspect-[3/4]">
+              <div className="col-span-5 flex items-center justify-center h-full min-h-0 py-3">
+                <div className="relative h-full max-h-[min(460px,56vh)] aspect-[3/4] max-w-full">
                   <div
                     aria-hidden
                     className="absolute inset-0 translate-x-3.5 translate-y-3.5 border border-[#C89B3C]/45 pointer-events-none"
@@ -278,7 +278,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, setIsOpen }) => {
             </div>
 
             {/* Bottom bar: Socials + Contact */}
-            <div className="relative z-10 pt-5 border-t border-white/10 flex items-center justify-between text-xs">
+            <div className="relative z-10 shrink-0 pt-4 border-t border-white/10 flex items-center justify-between gap-4 text-xs">
               <div className="flex items-center gap-7">
                 <a
                   href={STUDIO_DETAILS.instagramUrl}
@@ -314,12 +314,15 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, setIsOpen }) => {
               <div className="flex items-center gap-6 text-[11px] text-white/55">
                 <span className="inline-flex items-center gap-1.5">
                   <MapPin size={13} className="text-[#C89B3C]" />
-                  Hazaribagh · Traveling Worldwide
+                  Canary Hill Rd, Dipugarha, Hazaribagh · {STUDIO_DETAILS.hours}
                 </span>
-                <span className="inline-flex items-center gap-1.5">
+                <a
+                  href={`tel:${STUDIO_DETAILS.phone.replace(/\s+/g, '')}`}
+                  className="inline-flex items-center gap-1.5 hover:text-white transition-colors"
+                >
                   <Phone size={13} className="text-[#C89B3C]" />
                   {STUDIO_DETAILS.phone}
-                </span>
+                </a>
               </div>
             </div>
           </motion.div>

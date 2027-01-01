@@ -189,7 +189,7 @@ export const ContactSection: React.FC = () => {
                         required
                         value={formData.phone}
                         onChange={handleInputChange}
-                        placeholder="+91 99345 04101"
+                        placeholder="+91 62019 96896"
                         className="w-full bg-[#FAF9F5] border border-stone-200 px-4 py-3 text-sm text-stone-900 focus:outline-none focus:border-stone-900 transition-colors"
                       />
                     </div>

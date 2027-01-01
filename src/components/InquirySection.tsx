@@ -168,7 +168,7 @@ export const InquirySection: React.FC = () => {
                     <input
                       type="tel"
                       required
-                      placeholder="+91 99345 04101"
+                      placeholder="+91 62019 96896"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                       className={inputClass}
